@@ -182,7 +182,7 @@
   <project path="device/generic/common" name="android_device_generic_common" groups="pdk" remote="axion" />
   <project path="device/generic/goldfish" name="android_device_generic_goldfish" groups="pdk" remote="axion" />
   <project path="device/google/contexthub" name="android_device_google_contexthub" groups="device,pdk" remote="axion" />
-  <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="axion" />
+  <project path="device/lineage/sepolicy" name="axion_device_lineage_sepolicy" remote="yugen" />
   
   <!-- External  -->
   <project path="external/avb" name="android_external_avb" groups="pdk" remote="axion" />
